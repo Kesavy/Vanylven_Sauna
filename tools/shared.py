@@ -102,6 +102,7 @@ def assets(root):
         f'<link rel="stylesheet" href="{root}vendor/phosphor/regular.css">',
         f'<link rel="stylesheet" href="{root}vendor/phosphor/light.css">',
         ANALYTICS,
+        umami(),
     ])
 
 
@@ -371,3 +372,84 @@ MAIL_JS = '''
 
 CSS += MAIL_CSS
 JS += MAIL_JS
+
+
+# ---- Umami: which buttons and links people use (cookieless) ----
+# Fill in the website ID from Umami (Settings > Websites) to switch it on. Empty = nothing is loaded.
+UMAMI_ID = ''
+UMAMI_SRC = 'https://cloud.umami.is/script.js'
+
+
+def umami():
+    """The Umami tag for <head>. Counts only on the live domain, so local copies and the portfolio demo stay out."""
+    if not UMAMI_ID:
+        return ''
+    return (f'<script defer src="{UMAMI_SRC}" data-website-id="{UMAMI_ID}" '
+            'data-domains="www.vanylvensauna.no,vanylvensauna.no" data-do-not-track="true"></script>')
+
+
+TRACK_JS = '''
+  // Click tracking: one listener names each click by where the link goes and where on the page it sits.
+  // Events go to Vercel Web Analytics (Analytics > Events), and to Umami too if it is ever switched on.
+  (() => {
+    const track = (name, data) => {
+      try { if (window.va) window.va('event', { name, data }); } catch {}
+      try { if (window.umami) umami.track(name, data); } catch {}
+    };
+    const lang = document.documentElement.lang;
+    // Where on the page: the menu, the header, a section's id or first class, the footer
+    const place = (el) => {
+      const box = el.closest('#fog, .nav, .mbar, footer, section, aside, form, .done, .copybox, .mailcopy');
+      if (!box) return 'page';
+      if (box.id === 'fog') return 'menu';
+      if (box.classList.contains('nav')) return 'header';
+      if (box.classList.contains('mbar')) return 'mobile-bar';
+      if (box.tagName === 'FOOTER') return 'footer';
+      if (box.classList.contains('duo')) return 'gift-find';
+      return box.id || box.classList[0] || box.tagName.toLowerCase();
+    };
+    const rules = [
+      [/calendly\.com/, 'book'],
+      [/^mailto:/, 'contact', { channel: 'email' }],
+      [/facebook\.com/, 'contact', { channel: 'messenger' }],
+      [/instagram\.com/, 'contact', { channel: 'instagram' }],
+      [/g\.page\/.*review/, 'review'],
+      [/google\.com\/maps\/dir|maps\.app\.goo\.gl/, 'directions', { app: 'google' }],
+      [/maps\.apple\.com/, 'directions', { app: 'apple' }],
+      [/lossless\.cz/, 'credit'],
+      [/(^|\/)gift\/$/, 'gift-open'],
+      [/(^|\/)pay\/(#.*)?$/, 'pay-open'],
+      [/(^|\/)find\/$/, 'find-open'],
+      [/(^|\/)privacy\/$/, 'privacy-open'],
+    ];
+    document.addEventListener('click', (e) => {
+      const el = e.target.closest('a[href], button');
+      if (!el) return;
+      const where = place(el);
+      if (el.tagName === 'A') {
+        const href = el.getAttribute('href');
+        if (el.hasAttribute('hreflang')) return track('language', { to: el.getAttribute('hreflang'), place: where });
+        for (const [re, name, extra] of rules) if (re.test(href)) return track(name, { place: where, ...(extra || {}) });
+        if (/#plan$/.test(href)) return track(where === 'menu' ? 'menu' : 'prices', { target: 'plan', place: where });
+        if (where === 'menu' && href.includes('#')) return track('menu', { target: href.split('#')[1] });
+        return;
+      }
+      // Buttons
+      if (el.matches('.menu-btn[aria-controls]')) return track('menu-open');
+      if (el.matches('.go-next, .go-prev')) return track('carousel', { which: el.closest('.ritual') ? 'ritual' : 'shore', dir: el.matches('.go-next') ? 'next' : 'prev' });
+      if (el.matches('[role=tab]')) return track('pay-tab', { tab: el.getAttribute('aria-controls') });
+      if (el.matches('.copy[data-copy]')) {
+        const v = el.dataset.copy;
+        return track('copy', { what: /^\d{6}$/.test(v) ? 'vipps' : /^NO\d/.test(v) ? 'iban' : /XXX$/.test(v) ? 'swift' : 'account-name' });
+      }
+      if (el.matches('.mc-copy')) return track('copy', { what: 'email-address' });
+    }, true);
+    // Questions people open in the FAQ
+    document.addEventListener('toggle', (e) => {
+      const d = e.target;
+      if (d.tagName === 'DETAILS' && d.open && d.closest('.faq')) track('faq', { q: d.querySelector('summary').textContent.trim(), lang });
+    }, true);
+    window.vsTrack = track;
+  })();
+'''
+JS += TRACK_JS

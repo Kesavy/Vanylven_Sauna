@@ -393,6 +393,7 @@ T = r'''<!doctype html>
       done.querySelector('p').innerHTML = fill(t.doneP, v);
       out('no').textContent = t.no + ' ' + v.n;
       form.hidden = true; done.hidden = false; done.querySelector('h2').focus();
+      if (window.vsTrack) vsTrack('gift-order', {{ hours: Number(hours()), lang: t.lang }});
       done.scrollIntoView({{ behavior: 'smooth', block: 'center' }});
     }} catch (e2) {{
       mailFallback();
@@ -408,6 +409,7 @@ T = r'''<!doctype html>
   // Fallback: the buyer's own email app with the order filled in.
   // If no email app takes over either (the page keeps focus), the order is shown to copy instead.
   function mailFallback() {{
+    if (window.vsTrack) vsTrack('gift-order-email', {{ hours: Number(hours()), lang: t.lang }});
     let left = false;
     const away = () => {{ left = true; }};
     addEventListener('blur', away, {{ once: true }});

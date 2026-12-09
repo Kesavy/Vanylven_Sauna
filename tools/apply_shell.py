@@ -24,7 +24,11 @@ for path, lang, img, lang_href in [('index.html', 'nn', 'img/', 'en/'), ('en/ind
     root = ''
     fq = '\n'.join(['<!-- faq -->', '<style>' + faq.CSS + '</style>', faq.section(lang, root), faq.data(lang), '<!-- /faq -->'])
     s, n6 = re.subn(r'<!-- faq -->.*?<!-- /faq -->', lambda m: fq, s, count=1, flags=re.S)
-    assert (n1, n2, n3, n4, n5, n6) == (1, 1, 1, 1, 1, 1), (path, n1, n2, n3, n4, n5, n6)
+    um = '\n'.join(x for x in ['<!-- umami -->', shared.umami(), '<!-- /umami -->'] if x)
+    s, n7 = re.subn(r'<!-- umami -->.*?<!-- /umami -->', lambda m: um, s, count=1, flags=re.S)
+    tr = '\n'.join(['<!-- track -->', '<script>' + shared.TRACK_JS + '</script>', '<!-- /track -->'])
+    s, n8 = re.subn(r'<!-- track -->.*?<!-- /track -->', lambda m: tr, s, count=1, flags=re.S)
+    assert (n1, n2, n3, n4, n5, n6, n7, n8) == (1, 1, 1, 1, 1, 1, 1, 1), (path, n1, n2, n3, n4, n5, n6, n7, n8)
     with open(p, 'w', encoding='utf-8', newline='') as f:
         f.write(s)
     print('updated', path)

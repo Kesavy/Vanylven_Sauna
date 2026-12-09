@@ -210,6 +210,7 @@ T = r'''<!doctype html>
     gate.querySelector('button').addEventListener('click', () => {{
       if (gate.querySelector('input').checked) try {{ localStorage.setItem(KEY, '1'); }} catch {{}}
       load(true);
+      if (window.vsTrack) vsTrack('map-show', {{ always: gate.querySelector('input').checked }});
     }});
   }})();
 </script>
