@@ -3,6 +3,7 @@
 
 CALENDLY = 'https://calendly.com/vanylvensauna/sauna'
 # Gift card orders go to this service (separate Vercel project, see the vanylven_vouchers folder)
+SHARE_IMAGE = 'https://vanylven-vouchers.vercel.app/api/og'
 VOUCHER_API = 'https://vanylven-vouchers.vercel.app/api/order'
 
 # Public address of the site. Change this one line when the site moves to its own domain,
@@ -25,6 +26,8 @@ def seo(page, lang, title, desc, image):
     """Canonical, language alternates and share tags for one page.
     page: path below the language root ('' for home, 'gift/', 'pay/'). image: path below the site root."""
     en, nn = SITE + 'en/' + page, SITE + page
+    # Live share picture (photo, page summary, weather in Fiskå), drawn by the gift card service
+    share = SHARE_IMAGE + f"?lang={lang}&amp;page={(page.strip('/') or 'home')}"
     url = en if lang == 'en' else nn
     locale = 'en_GB' if lang == 'en' else 'nn_NO'
     return f'''<link rel="canonical" href="{url}">
@@ -40,9 +43,13 @@ def seo(page, lang, title, desc, image):
 <meta property="og:url" content="{url}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
-<meta property="og:image" content="{SITE}{image}">
+<meta property="og:image" content="{share}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{title}">
-<meta name="twitter:card" content="summary_large_image">'''
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{share}">'''
 
 
 def place(lang, desc):
