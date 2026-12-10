@@ -3,7 +3,7 @@
 
 CALENDLY = 'https://calendly.com/vanylvensauna/sauna'
 # Gift card orders go to this service (separate Vercel project, see the vanylven_vouchers folder)
-SHARE_IMAGE = 'https://vanylven-vouchers.vercel.app/api/og'
+SHARE_IMAGE = 'https://www.vanylvensauna.no/share/'  # rewritten to the gift card service's /api/og (vercel.json)
 VOUCHER_API = 'https://vanylven-vouchers.vercel.app/api/order'
 
 # Public address of the site. Change this one line when the site moves to its own domain,
@@ -27,7 +27,7 @@ def seo(page, lang, title, desc, image):
     page: path below the language root ('' for home, 'gift/', 'pay/'). image: path below the site root."""
     en, nn = SITE + 'en/' + page, SITE + page
     # Live share picture (photo, page summary, weather in Fiskå), drawn by the gift card service
-    share = SHARE_IMAGE + f"?lang={lang}&amp;page={(page.strip('/') or 'home')}"
+    share = SHARE_IMAGE + f"{lang}/{(page.strip('/') or 'home')}.jpg?v=2"
     url = en if lang == 'en' else nn
     locale = 'en_GB' if lang == 'en' else 'nn_NO'
     return f'''<link rel="canonical" href="{url}">

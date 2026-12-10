@@ -111,5 +111,11 @@
       "destination": "/en/",
       "permanent": true
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/share/:lang/:page.jpg",
+      "destination": "https://vanylven-vouchers.vercel.app/api/og?lang=:lang&page=:page"
+    }
   ]
 }
