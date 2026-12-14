@@ -249,7 +249,7 @@ en = dict(
   desc='How to pay for your session at Vanylven Sauna, with Vipps or by bank transfer from abroad.',
   alt_lang='nn', alt_name='Norsk', nav_label='Page links', nav_prices='Prices',
   pre='Not booked yet? <a href="https://calendly.com/vanylvensauna/sauna" target="_blank" rel="noopener">Pick a time first</a>. Have a gift card? No need to pay, just <a href="mailto:vanylvensauna@gmail.com">email us</a> the number of your gift card.',
-  h1='Pay for your session', lead='Pay before you come. Once your payment is in, we send you the door code the day before your visit.',
+  h1='Pay for your session', lead='Pay before you come. Once your payment is in, we send you the key box code the day before your visit.',
   private_price='NOK 600', prices_h='What to pay', private_name='Private sauna', private_unit='2 hours, up to 8 people', open_name='Open sauna', open_unit='per person, paid when you arrive', open_price='NOK 100',
   switch_label='How do you want to pay?', tab_vipps='I have Vipps', tab_abroad='From abroad',
   vipps_h='Pay with Vipps',
@@ -263,7 +263,7 @@ en = dict(
   abroad_h='Pay by bank transfer', l_name='Account name', l_amount='Amount', amount_value='NOK 600 (Private Sauna) or NOK 100 per person (Open Sauna)',
   ref_note='In the payment reference, write <strong>the date of your session and your name</strong>. <span>That is how we match your payment to your booking.</span>',
   abroad_side='Most visitors from abroad do not have Vipps, so a bank transfer is the way to go. International transfers can take a few working days, so pay as soon as you have booked. Questions? Email <a href="mailto:vanylvensauna@gmail.com">vanylvensauna@gmail.com</a>.',
-  after_h='What happens next', after_p='When your payment has come in, we send you the code to the sauna door the day before your visit.',
+  after_h='What happens next', after_p='When your payment has come in, we send you the code to the key box the day before your visit.',
   book_h='Not booked yet?', book_p='Pick a free time in the calendar first, then pay here.', book_btn='Book a session',
 )
 nn = dict(
@@ -271,7 +271,7 @@ nn = dict(
   desc='Slik betaler du for økta i Vanylven Sauna, med Vipps eller med bankoverføring frå utlandet.',
   alt_lang='en', alt_name='English', nav_label='Lenker', nav_prices='Prisar',
   pre='Ikkje booka enno? <a href="https://calendly.com/vanylvensauna/sauna" target="_blank" rel="noopener">Vel ei tid først</a>. Har du gåvekort? Då treng du ikkje betale, berre <a href="mailto:vanylvensauna@gmail.com">send oss</a> nummeret på gåvekortet.',
-  h1='Betal for økta', lead='Betal før du kjem. Når betalinga er komen inn, sender vi deg koden til døra dagen før besøket.',
+  h1='Betal for økta', lead='Betal før du kjem. Når betalinga er komen inn, sender vi deg koden til nøkkelboksen dagen før besøket.',
   private_price='600 kr', prices_h='Kva du betaler', private_name='Privat badstue', private_unit='2 timar, opptil 8 personar', open_name='Open badstue', open_unit='per person, betal når du kjem', open_price='100 kr',
   switch_label='Korleis vil du betale?', tab_vipps='Eg har Vipps', tab_abroad='Frå utlandet',
   vipps_h='Betal med Vipps',
@@ -285,7 +285,7 @@ nn = dict(
   abroad_h='Betal med bankoverføring', l_name='Kontonamn', l_amount='Beløp', amount_value='600 kr (privat badstue) eller 100 kr per person (open badstue)',
   ref_note='I referansefeltet skriv du <strong>datoen for økta og namnet ditt</strong>. <span>Slik finn vi ut kva booking betalinga høyrer til.</span>',
   abroad_side='Dei fleste som kjem frå utlandet har ikkje Vipps, så då er bankoverføring vegen å gå. Utanlandske overføringar kan ta nokre arbeidsdagar, så betal så snart du har booka. Spørsmål? Send e-post til <a href="mailto:vanylvensauna@gmail.com">vanylvensauna@gmail.com</a>.',
-  after_h='Kva skjer så', after_p='Når betalinga er komen inn, sender vi deg koden til badstudøra dagen før besøket.',
+  after_h='Kva skjer så', after_p='Når betalinga er komen inn, sender vi deg koden til nøkkelboksen dagen før besøket.',
   book_h='Ikkje booka enno?', book_p='Vel ei ledig tid i kalenderen først, og betal så her.', book_btn='Book ei økt',
 )
 for d, path, img, home, alt_href in [

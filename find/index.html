@@ -271,14 +271,14 @@
       <h2 class="sec-h" id="arrive-h">Slik finn du fram</h2>
       <ol class="steps">
         <li><span class="pebble" aria-hidden="true">1</span><h3>Køyr eller gå til Fiskå Brygge Gjestgiveri</h3><p>Badstua ligg midt på Fiskå, ved hamna. Knappane for vegbeskriving over tek deg dit.</p></li>
-        <li><span class="pebble p2" aria-hidden="true">2</span><h3>Gå ned til sjøkanten</h3><p>Badstua står på svaberget rett nedanfor gjestgiveriet, heilt nede ved vatnet.</p></li>
-        <li><span class="pebble p3" aria-hidden="true">3</span><h3>Tast inn koden</h3><p>For privat badstue kjem koden på e-post dagen før. Open badstue på onsdagar treng ikkje booking.</p></li>
+        <li><span class="pebble p2" aria-hidden="true">2</span><h3>Gå ned til sjøkanten</h3><p>Badstua står rett nedanfor gjestgiveriet, heilt nede ved vatnet.</p></li>
+        <li><span class="pebble p3" aria-hidden="true">3</span><h3>Opne nøkkelboksen</h3><p>For privat badstue kjem koden på e-post dagen før. Open badstue på onsdagar treng ikkje booking.</p></li>
       </ol>
     </section>
 
     <section class="contact" aria-labelledby="contact-h">
       <h2 class="sec-h" id="contact-h">Spørsmål?</h2>
-      <p class="sec-lead">Vi har ikkje telefon, men vi svarar raskt på e-post og meldingar.</p>
+      <p class="sec-lead">Vi har ikkje eigen telefon, men vi svarar raskt på e-post og Messenger.</p>
       <ul class="channels">
         <li><a href="mailto:vanylvensauna@gmail.com"><i class="ph ph-envelope-simple ico" aria-hidden="true"></i><span><strong>E-post</strong><small>vanylvensauna@gmail.com<br>Spørsmål, økter utanom opningstidene, gåvekort</small></span><i class="ph ph-arrow-up-right" aria-hidden="true"></i></a></li>
         <li><a href="https://www.facebook.com/profile.php?id=61570144756846" target="_blank" rel="noopener"><i class="ph ph-messenger-logo ico" aria-hidden="true"></i><span><strong>Messenger</strong><small>Send oss ei melding på Facebook-sida vår</small></span><i class="ph ph-arrow-up-right" aria-hidden="true"></i></a></li>
@@ -470,7 +470,7 @@
       const code = (d.sky || '').replace(/_(day|night|polartwilight)$/, ''), night = /_night$/.test(d.sky || '');
       const parts = [
         `<span class="w-label">${W.now}</span>`,
-        `<span><i class="ph ph-${icon(code, night)}" aria-hidden="true"></i>${d.air}°${code ? ' ' + word(code).toLowerCase() : ''}</span>`,
+        `<span><i class="ph ph-${icon(code, night)}" aria-hidden="true"></i>${d.air}°${code ? ' ' + word(code) : ''}</span>`,
         d.sea != null ? `<span><i class="ph ph-waves" aria-hidden="true"></i>${W.sea} ${d.sea}°</span>` : '',
         d.sunrise ? `<span><i class="ph ph-sun" aria-hidden="true"></i>${W.sunrise} ${d.sunrise}</span>` : '',
         d.sunset ? `<span><i class="ph ph-sun-horizon" aria-hidden="true"></i>${W.sunset} ${d.sunset}</span>` : '',

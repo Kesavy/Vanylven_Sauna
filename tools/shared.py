@@ -299,7 +299,7 @@ def weather(lang):
       const code = (d.sky || '').replace(/_(day|night|polartwilight)$/, ''), night = /_night$/.test(d.sky || '');
       const parts = [
         `<span class="w-label">${W.now}</span>`,
-        `<span><i class="ph ph-${icon(code, night)}" aria-hidden="true"></i>${d.air}°${code ? ' ' + word(code).toLowerCase() : ''}</span>`,
+        `<span><i class="ph ph-${icon(code, night)}" aria-hidden="true"></i>${d.air}°${code ? ' ' + word(code) : ''}</span>`,
         d.sea != null ? `<span><i class="ph ph-waves" aria-hidden="true"></i>${W.sea} ${d.sea}°</span>` : '',
         d.sunrise ? `<span><i class="ph ph-sun" aria-hidden="true"></i>${W.sunrise} ${d.sunrise}</span>` : '',
         d.sunset ? `<span><i class="ph ph-sun-horizon" aria-hidden="true"></i>${W.sunset} ${d.sunset}</span>` : '',

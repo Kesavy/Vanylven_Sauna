@@ -432,9 +432,9 @@ def how(items):
 
 en = dict(
   lang='en', title='Sauna gift cards | Vanylven Sauna',
-  desc='Give a few quiet hours by the fjord: a Vanylven Sauna gift card for 2, 4 or 6 hours, valid for a year. Design it online and pay with Vipps or bank transfer.',
+  desc='Give a few relaxing hours by the fjord: a Vanylven Sauna gift card for 2, 4 or 6 hours, valid for a year. Design it online and pay with Vipps or bank transfer.',
   alt_lang='nn', alt_name='Norsk', nav_label='Page links', nav_prices='Prices',
-  h1='Give a few quiet hours', lead='A gift card is something to do, not something to keep. Fill in the card and see it take shape, then send us the order.',
+  h1='Give a few relaxing hours', lead='A gift card is something to do, not something to keep. Fill in the card, see it take shape, then send us the order.',
   l_gift='How long?', h2='2 hours', h4='4 hours', h6='6 hours',
   l_to='To', p_to='Who is it for?', l_from='From', p_from='Your name', l_msg='A short message', optional='(optional)', p_msg='Happy birthday! Time to slow down.',
   l_email='Your email', p_email='So we can send you the card',
@@ -453,9 +453,9 @@ en = dict(
 )
 nn = dict(
   lang='nn', title='Gåvekort til badstua | Vanylven Sauna',
-  desc='Gi nokre stille timar ved fjorden: eit gåvekort frå Vanylven Sauna for 2, 4 eller 6 timar, gyldig i eitt år. Lag det på nettsida og betal med Vipps eller bankoverføring.',
+  desc='Gi vekk avslappande timar ved fjorden: eit gåvekort frå Vanylven Sauna for 2, 4 eller 6 timar, gyldig i eitt år. Lag det på nettsida og betal med Vipps eller bankoverføring.',
   alt_lang='en', alt_name='English', nav_label='Lenker', nav_prices='Prisar',
-  h1='Gi nokre stille timar', lead='Eit gåvekort er noko å gjere, ikkje noko å ha. Fyll ut kortet og sjå det ta form, og send oss så bestillinga.',
+  h1='Gi vekk nokre avslappande timar', lead='Eit gåvekort er noko å gjere, ikkje noko å ha. Fyll ut kortet, sjå det ta form, og send oss så bestillinga.',
   l_gift='Kor lenge?', h2='2 timar', h4='4 timar', h6='6 timar',
   l_to='Til', p_to='Kven er det til?', l_from='Frå', p_from='Namnet ditt', l_msg='Ei kort helsing', optional='(valfritt)', p_msg='Gratulerer med dagen! Tid for å senke skuldrane.',
   l_email='E-posten din', p_email='Så vi kan sende deg kortet',

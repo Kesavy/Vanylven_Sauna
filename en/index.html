@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vanylven Sauna | Sauna by the fjord in Fiskå, Vanylven</title>
-<meta name="description" content="A small sauna on the rocks of the Vanylvsfjord in Fiskå. Heat up, swim in the sea, slow down. Private sessions for up to 8 people, run by local volunteers.">
+<meta name="description" content="A small sauna by the Vanylvsfjord in Fiskå. Heat up, swim in the sea, slow down. Private sessions for up to 8 people, run by local volunteers.">
 <meta name="color-scheme" content="dark">
 <!-- seo -->
 <link rel="canonical" href="https://www.vanylvensauna.no/en/">
@@ -19,7 +19,7 @@
 <meta property="og:locale:alternate" content="nn_NO">
 <meta property="og:url" content="https://www.vanylvensauna.no/en/">
 <meta property="og:title" content="Vanylven Sauna | Sauna by the fjord in Fiskå, Vanylven">
-<meta property="og:description" content="A small sauna on the rocks of the Vanylvsfjord in Fiskå. Heat up, swim in the sea, slow down. Private sessions for up to 8 people, run by local volunteers.">
+<meta property="og:description" content="A small sauna by the Vanylvsfjord in Fiskå. Heat up, swim in the sea, slow down. Private sessions for up to 8 people, run by local volunteers.">
 <meta property="og:image" content="https://www.vanylvensauna.no/share/en/home.jpg?v=2">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -37,7 +37,7 @@
   "@id": "https://www.vanylvensauna.no/#sauna",
   "name": "Vanylven Sauna",
   "url": "https://www.vanylvensauna.no/en/",
-  "description": "A small sauna on the rocks of the Vanylvsfjord in Fiskå. Heat up, swim in the sea, slow down. Private sessions for up to 8 people, run by local volunteers.",
+  "description": "A small sauna by the Vanylvsfjord in Fiskå. Heat up, swim in the sea, slow down. Private sessions for up to 8 people, run by local volunteers.",
   "inLanguage": "en",
   "image": [
     "https://www.vanylvensauna.no/img/deck-fjord.jpg",
@@ -394,9 +394,12 @@
   .next a { color: var(--heat-soft); }
   .hero .next { color: rgb(238 242 241 / .8); text-shadow: 0 1px 18px rgb(0 0 0 / .5); }
   .finale .next { margin: 18px auto 0; max-width: 40ch; }
-  .finale .review { margin: 34px auto 0; font-size: .95rem; color: var(--muted); display: inline-flex; gap: 8px; align-items: center; }
-  .finale .review i { color: var(--heat-soft); }
-  .finale .review a { color: var(--heat-soft); }
+  /* A filled button, so it stays readable when the steam rises behind it */
+  .finale .review { margin: 34px auto 0; max-width: none; }
+  .finale .review a { display: inline-flex; gap: 10px; align-items: center; padding: 14px 24px; border-radius: 999px; background: var(--heat-soft); color: var(--on-heat);
+    font-size: 1rem; line-height: 1.3; text-align: left; text-decoration: none; transition: background-color .2s; }
+  .finale .review a:hover { background: #fff; }
+  .finale .review i { flex: none; font-size: 1.25em; }
   .gift-note { margin-top: 16px; display: flex; gap: 10px; align-items: baseline; color: var(--muted); font-size: .95rem; }
   .gift-note i { color: var(--heat-soft); position: relative; top: 2px; }
   .paylink { color: var(--heat-soft); font-weight: 600; text-decoration: none; white-space: nowrap; }
@@ -557,14 +560,14 @@
       <div class="fog-scroll"><div class="fog-intro"></div></div>
       <div class="shade"></div>
       <div class="content wrap">
-        <h1>Step into the steam.</h1>
-        <p>A small sauna on the rocks of the Vanylvsfjord in Fiskå. Heat up, swim in the sea, slow down.</p>
+        <h1>Step into the steam</h1>
+        <p>A small sauna by the Vanylvsfjord in Fiskå. Heat up, swim in the sea, slow down.</p>
         <div class="ctas">
           <a class="btn btn-heat book" href="https://calendly.com/vanylvensauna/sauna" target="_blank" rel="noopener">Book a session <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
           <a class="btn btn-glass" href="#plan">See prices</a>
           <a class="btn btn-glass lang" href="../" hreflang="nn" lang="nn"><i class="ph ph-globe" aria-hidden="true"></i>Norsk</a>
         </div>
-        <p class="next">Book a time, then <a href="pay/">pay with Vipps or bank transfer</a>. Your door code comes the day before.</p>
+        <p class="next">Book a time, then <a href="pay/">pay with Vipps or bank transfer</a>. The key box code comes the day before.</p>
       </div>
     </div>
   </section>
@@ -572,7 +575,7 @@
   <!-- MANIFESTO -->
   <section class="manifesto" aria-label="About the sauna">
     <div class="wrap">
-      <p id="manifesto">On the rocks below Fiskå, a small sauna looks out over the Vanylvsfjord. It is run by volunteers from Vanylven, and it is open to anyone who wants to feel the <span data-tone="hot">heat,</span> the <span data-tone="cold">cold sea,</span> and the calm that comes after.</p>
+      <p id="manifesto">On the shore in the centre of Fiskå, a small sauna looks out over the Vanylvsfjord. It is run by volunteers from Vanylven, and it is open to anyone who wants to feel the <span data-tone="hot">heat,</span> the <span data-tone="cold">cold sea,</span> and the calm that comes after.</p>
     </div>
   </section>
 
@@ -607,7 +610,7 @@
           <div class="wrap">
             <span class="count">1 of 6</span>
             <h2>Arrive</h2>
-            <p>Walk down to the shore below Fiskå Brygge Gjestgiveri. Enter your door code. Leave the day outside.</p>
+            <p>Walk down to the shore below Fiskå Brygge Gjestgiveri. Open the key box with your code. Leave the day outside.</p>
           </div>
         </article>
         <article class="act hot">
@@ -686,12 +689,12 @@
             <dt>Group size</dt><dd>Up to 8 people</dd>
           </dl>
           <a class="btn btn-heat book" href="https://calendly.com/vanylvensauna/sauna" target="_blank" rel="noopener">Book a session <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
-          <p class="next">Book a time, then <a href="pay/">pay with Vipps or bank transfer</a>. Your door code comes the day before.</p>
+          <p class="next">Book a time, then <a href="pay/">pay with Vipps or bank transfer</a>. The key box code comes the day before.</p>
         </article>
         <article class="option open reveal">
           <header><h3>Open sauna</h3><span class="tag">Shared<span class="pebble p4" aria-hidden="true"><i class="ph-light ph-users-three"></i></span></span></header>
           <div class="price"><strong>NOK 100</strong><span>per person</span></div>
-          <p>Just come, pay and relax. No booking needed. Share the heat with locals and other guests, and stay as long as you like.</p>
+          <p>Just come, pay and relax. No need to book ahead. Share the heat with locals and other guests. Come on your own or meet up with friends.</p>
           <dl><dt>When</dt><dd>Wednesday, 17:00 to 20:00</dd></dl>
           <p class="next">The sauna is open and you can enter any time during opening hours. Pay NOK 100 <a href="pay/">with Vipps or bank transfer</a> when you arrive.</p>
         </article>
@@ -722,7 +725,7 @@
             </li>
             <li class="reveal">
               <span class="pebble p3" aria-hidden="true">3</span>
-              <div><h4>Get your door code</h4><p>Once your payment is in, we send you the code to the sauna the day before your visit.</p></div>
+              <div><h4>Get your key box code</h4><p>Once your payment is in, we send you the code the day before your visit.</p></div>
             </li>
             <li class="cancel reveal" style="display:flex">
               <i class="ph ph-calendar-x" aria-hidden="true"></i>
@@ -778,7 +781,7 @@
       <article class="card reveal">
         <img src="../img/gift-card.png" width="587" height="624" loading="lazy" alt="A Vanylven Sauna gift card">
         <div class="body">
-          <h2>Give a few quiet hours</h2>
+          <h2>Give a few relaxing hours</h2>
           <p>A gift card is something to do, not something to keep. You choose the number of hours.</p>
           <div class="row"><a class="btn btn-glass" href="gift/">Design a gift card <i class="ph ph-arrow-right" aria-hidden="true"></i></a></div>
         </div>
@@ -832,7 +835,7 @@
           </details>
           <details>
             <summary>When is the sauna open?<i class="ph ph-plus" aria-hidden="true"></i></summary>
-            <p>Private sessions run Thursday to Sunday, 10:00 to 20:00, with the last start at 18:00. Open sauna is every Wednesday, 17:00 to 20:00. For other times, email <a href="mailto:vanylvensauna@gmail.com">vanylvensauna@gmail.com</a> or message us on <a href="https://www.facebook.com/profile.php?id=61570144756846" target="_blank" rel="noopener">Messenger</a>.</p>
+            <p>Private sessions run Thursday to Sunday, 10:00 to 20:00, with the last start at 18:00. Open sauna is every Wednesday, 17:00 to 20:00. For other times, email <a href="mailto:vanylvensauna@gmail.com">vanylvensauna@gmail.com</a> or message us on <a href="https://www.facebook.com/profile.php?id=61570144756846" target="_blank" rel="noopener">Messenger</a>, and we will do our best to fit you in.</p>
           </details>
           <details>
             <summary>How do I book?<i class="ph ph-plus" aria-hidden="true"></i></summary>
@@ -844,7 +847,7 @@
           </details>
           <details>
             <summary>How do I get in?<i class="ph ph-plus" aria-hidden="true"></i></summary>
-            <p>When your payment is in, we email you the door code the day before your visit.</p>
+            <p>When your payment is in, we email you the code to the key box the day before your visit.</p>
           </details>
           <details>
             <summary>Can I swim in the sea?<i class="ph ph-plus" aria-hidden="true"></i></summary>
@@ -870,7 +873,7 @@
           </details>
           <details>
             <summary>Where is the sauna?<i class="ph ph-plus" aria-hidden="true"></i></summary>
-            <p>On the shore below Fiskå Brygge Gjestgiveri in Fiskå, Vanylven, in Møre og Romsdal, not far from Stad. <a href="find/">Map and directions</a>.</p>
+            <p>On the shore below Fiskå Brygge Gjestgiveri in Fiskå, Vanylven, in Møre og Romsdal. <a href="find/">Map and directions</a>.</p>
           </details>
           <details>
             <summary>Who runs the sauna?<i class="ph ph-plus" aria-hidden="true"></i></summary>
@@ -902,7 +905,7 @@
       "name": "When is the sauna open?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Private sessions run Thursday to Sunday, 10:00 to 20:00, with the last start at 18:00. Open sauna is every Wednesday, 17:00 to 20:00. For other times, email vanylvensauna@gmail.com or message us on Messenger."
+        "text": "Private sessions run Thursday to Sunday, 10:00 to 20:00, with the last start at 18:00. Open sauna is every Wednesday, 17:00 to 20:00. For other times, email vanylvensauna@gmail.com or message us on Messenger, and we will do our best to fit you in."
       }
     },
     {
@@ -926,7 +929,7 @@
       "name": "How do I get in?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When your payment is in, we email you the door code the day before your visit."
+        "text": "When your payment is in, we email you the code to the key box the day before your visit."
       }
     },
     {
@@ -974,7 +977,7 @@
       "name": "Where is the sauna?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "On the shore below Fiskå Brygge Gjestgiveri in Fiskå, Vanylven, in Møre og Romsdal, not far from Stad. Map and directions."
+        "text": "On the shore below Fiskå Brygge Gjestgiveri in Fiskå, Vanylven, in Møre og Romsdal. Map and directions."
       }
     },
     {
@@ -993,11 +996,11 @@
   <section class="finale" id="finale">
     <canvas class="steam" data-steam="finale" aria-hidden="true"></canvas>
     <div class="content">
-      <h2 class="reveal">Your turn.</h2>
+      <h2 class="reveal">Your turn</h2>
       <p class="reveal">Private sessions Thursday to Sunday. Open sauna every Wednesday evening.</p>
       <a class="btn btn-heat book reveal" href="https://calendly.com/vanylvensauna/sauna" target="_blank" rel="noopener">Book a session <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
-      <p class="next reveal">Book a time, then <a href="pay/">pay with Vipps or bank transfer</a>. Your door code comes the day before.</p>
-      <p class="review reveal"><i class="ph ph-star" aria-hidden="true"></i><span>Been with us? <a href="https://g.page/r/CasW7u5nZ30fEBM/review" target="_blank" rel="noopener">Leave a review on Google</a></span></p>
+      <p class="next reveal">Book a time, then <a href="pay/">pay with Vipps or bank transfer</a>. The key box code comes the day before.</p>
+      <p class="review reveal"><a href="https://g.page/r/CasW7u5nZ30fEBM/review" target="_blank" rel="noopener"><i class="ph ph-star" aria-hidden="true"></i><span>Been with us? <b>Leave a review on Google</b></span></a></p>
     </div>
   </section>
 </main>
@@ -1495,7 +1498,7 @@
       const code = (d.sky || '').replace(/_(day|night|polartwilight)$/, ''), night = /_night$/.test(d.sky || '');
       const parts = [
         `<span class="w-label">${W.now}</span>`,
-        `<span><i class="ph ph-${icon(code, night)}" aria-hidden="true"></i>${d.air}°${code ? ' ' + word(code).toLowerCase() : ''}</span>`,
+        `<span><i class="ph ph-${icon(code, night)}" aria-hidden="true"></i>${d.air}°${code ? ' ' + word(code) : ''}</span>`,
         d.sea != null ? `<span><i class="ph ph-waves" aria-hidden="true"></i>${W.sea} ${d.sea}°</span>` : '',
         d.sunrise ? `<span><i class="ph ph-sun" aria-hidden="true"></i>${W.sunrise} ${d.sunrise}</span>` : '',
         d.sunset ? `<span><i class="ph ph-sun-horizon" aria-hidden="true"></i>${W.sunset} ${d.sunset}</span>` : '',
