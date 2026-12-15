@@ -34,7 +34,7 @@ def llms():
     qa = '\n'.join(f'- **{q}** {faq.plain(a.replace("{root}", SITE + "en/"))}' for q, a in faq.FAQ['en']['items'])
     return f'''# Vanylven Sauna
 
-> A small public sauna on the shore of the Vanylvsfjord in Fiskå, Vanylven municipality (Møre og Romsdal, Norway), below Fiskå Brygge Gjestgiveri. Built by Stad Kystbygg and run by local volunteers. Private sessions for up to 8 people, and an open sauna on Wednesday evenings. Sea swimming straight from the shore.
+> A small public sauna on the shore of the Vanylvsfjord in Fiskå, Vanylven municipality (Møre og Romsdal, Norway), below [Fiskå Brygge Gjestgiveri](https://www.fiskaabrygge.no/). Built by Stad Kystbygg and run by local volunteers. Private sessions for up to 8 people, and an open sauna on Wednesday evenings. Sea swimming straight from the shore.
 
 Key facts:
 
