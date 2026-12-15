@@ -455,7 +455,7 @@ nn = dict(
   lang='nn', title='Gåvekort til badstua | Vanylven Sauna',
   desc='Gi vekk avslappande timar ved fjorden: eit gåvekort frå Vanylven Sauna for 2, 4 eller 6 timar, gyldig i eitt år. Lag det på nettsida og betal med Vipps eller bankoverføring.',
   alt_lang='en', alt_name='English', nav_label='Lenker', nav_prices='Prisar',
-  h1='Gi vekk nokre avslappande timar', lead='Eit gåvekort er noko å gjere, ikkje noko å ha. Fyll ut kortet, sjå det ta form, og send oss så bestillinga.',
+  h1='Gi vekk avslappande timar', lead='Eit gåvekort er noko å gjere, ikkje noko å ha. Fyll ut kortet, sjå det ta form, og send oss så bestillinga.',
   l_gift='Kor lenge?', h2='2 timar', h4='4 timar', h6='6 timar',
   l_to='Til', p_to='Kven er det til?', l_from='Frå', p_from='Namnet ditt', l_msg='Ei kort helsing', optional='(valfritt)', p_msg='Gratulerer med dagen! Tid for å senke skuldrane.',
   l_email='E-posten din', p_email='Så vi kan sende deg kortet',
