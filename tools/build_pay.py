@@ -90,6 +90,9 @@ T = r'''<!doctype html>
   .copy:hover {{ background: rgb(255 255 255 / .15); }}
   .copy.done {{ background: var(--ink); color: var(--night); }}
   .copy i {{ font-size: 1.1em; }}
+  /* An unseen copy of the longer label reserves the width, so "Copied" always fits and nothing shifts */
+  .copy span {{ display: inline-grid; text-align: center; white-space: nowrap; }}
+  .copy span::after {{ content: attr(data-done); height: 0; overflow: hidden; visibility: hidden; }}
 
   .note {{ margin-top: 22px; display: flex; gap: 14px; padding: 18px 20px; border-radius: var(--radius); background: rgb(239 106 50 / .08); box-shadow: inset 0 0 0 1px rgb(239 106 50 / .22); }}
   .note i {{ font-size: 1.4rem; color: var(--heat-soft); flex: none; }}
@@ -161,7 +164,7 @@ T = r'''<!doctype html>
           <li><span class="pebble p4" aria-hidden="true">4</span><p>{v4}</p></li>
         </ol>
         <dl class="rows" style="margin-top:32px">
-          <div class="row"><div><dt>{l_vipps}</dt><dd>943550</dd></div><button class="copy" type="button" data-copy="943550"><i class="ph ph-copy" aria-hidden="true"></i><span>{copy}</span></button></div>
+          <div class="row"><div><dt>{l_vipps}</dt><dd>943550</dd></div><button class="copy" type="button" data-copy="943550"><i class="ph ph-copy" aria-hidden="true"></i><span data-done="{copied}">{copy}</span></button></div>
         </dl>
         <div class="note"><i class="ph ph-chat-text" aria-hidden="true"></i><p>{msg_note}</p></div>
       </div>
@@ -176,9 +179,9 @@ T = r'''<!doctype html>
       <div>
         <h2>{abroad_h}</h2>
         <dl class="rows">
-          <div class="row"><div><dt>{l_name}</dt><dd>Sauna</dd></div><button class="copy" type="button" data-copy="Sauna"><i class="ph ph-copy" aria-hidden="true"></i><span>{copy}</span></button></div>
-          <div class="row"><div><dt>IBAN</dt><dd>NO84 3905 3414 714</dd></div><button class="copy" type="button" data-copy="NO8439053414714"><i class="ph ph-copy" aria-hidden="true"></i><span>{copy}</span></button></div>
-          <div class="row"><div><dt>SWIFT / BIC</dt><dd>SPARNO22XXX</dd></div><button class="copy" type="button" data-copy="SPARNO22XXX"><i class="ph ph-copy" aria-hidden="true"></i><span>{copy}</span></button></div>
+          <div class="row"><div><dt>{l_name}</dt><dd>Sauna</dd></div><button class="copy" type="button" data-copy="Sauna"><i class="ph ph-copy" aria-hidden="true"></i><span data-done="{copied}">{copy}</span></button></div>
+          <div class="row"><div><dt>IBAN</dt><dd>NO84 3905 3414 714</dd></div><button class="copy" type="button" data-copy="NO8439053414714"><i class="ph ph-copy" aria-hidden="true"></i><span data-done="{copied}">{copy}</span></button></div>
+          <div class="row"><div><dt>SWIFT / BIC</dt><dd>SPARNO22XXX</dd></div><button class="copy" type="button" data-copy="SPARNO22XXX"><i class="ph ph-copy" aria-hidden="true"></i><span data-done="{copied}">{copy}</span></button></div>
           <div class="row"><div><dt>{l_amount}</dt><dd>{amount_value}</dd></div></div>
         </dl>
         <div class="note"><i class="ph ph-chat-text" aria-hidden="true"></i><p>{ref_note}</p></div>
@@ -233,10 +236,9 @@ T = r'''<!doctype html>
     const label = b.querySelector('span'), icon = b.querySelector('i'), text = label.textContent;
     b.addEventListener('click', async () => {{
       try {{ await navigator.clipboard.writeText(b.dataset.copy); }} catch (e) {{ return; }}
-      b.style.width = b.offsetWidth + 'px'; // same size while it says "Copied"
       b.classList.add('done'); label.textContent = '{copied}'; icon.className = 'ph ph-check';
       live.textContent = '{copied}: ' + b.dataset.copy;
-      setTimeout(() => {{ b.classList.remove('done'); label.textContent = text; icon.className = 'ph ph-copy'; b.style.width = ''; }}, 1800);
+      setTimeout(() => {{ b.classList.remove('done'); label.textContent = text; icon.className = 'ph ph-copy'; }}, 1800);
     }});
   }});
 {shell_js}</script>

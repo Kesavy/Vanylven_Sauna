@@ -320,7 +320,7 @@ MAIL_CSS = '''
   .mailcopy.show { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
   .mailcopy p { margin: 0; color: var(--muted); font-size: .88rem; grid-column: 1; }
   .mailcopy b { font-size: 1.05rem; color: var(--ink); word-break: break-all; grid-column: 1; }
-  .mailcopy .mc-copy { grid-column: 2; grid-row: 1 / span 2; border: 0; cursor: pointer; border-radius: 999px; padding: 12px 18px; min-width: 104px;
+  .mailcopy .mc-copy { grid-column: 2; grid-row: 1 / span 2; border: 0; cursor: pointer; border-radius: 999px; padding: 12px 18px; min-width: 124px;
     font: inherit; font-weight: 700; background: var(--heat); color: var(--on-heat); display: inline-flex; gap: 8px; align-items: center; justify-content: center; }
   .mailcopy .mc-close { position: absolute; top: -10px; right: -10px; width: 30px; height: 30px; border-radius: 50%; border: 0; cursor: pointer;
     background: #2a3438; color: var(--ink); display: grid; place-items: center; font-size: .9rem; }
