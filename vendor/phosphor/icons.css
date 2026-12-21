@@ -1,5 +1,5 @@
 /* Phosphor Icons 2.1.1, MIT licence, phosphoricons.com. Only the icons this site uses: see tools/build_icons.py */
-@font-face { font-family: "Phosphor"; src: url("./icons-regular.woff2?v=8dbc627c") format("woff2"); font-weight: normal; font-style: normal; font-display: block; }
+@font-face { font-family: "Phosphor"; src: url("./icons-regular.woff2?v=54de3a87") format("woff2"); font-weight: normal; font-style: normal; font-display: block; }
 .ph { font-family: "Phosphor" !important; speak: never; font-style: normal; font-weight: normal; font-variant: normal; text-transform: none; line-height: 1; letter-spacing: 0; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
 .ph.ph-apple-logo:before { content: "\e516"; }
 .ph.ph-arrow-left:before { content: "\e058"; }
@@ -44,6 +44,7 @@
 .ph.ph-sun:before { content: "\e472"; }
 .ph.ph-sun-horizon:before { content: "\e5b6"; }
 .ph.ph-waves:before { content: "\e6de"; }
+.ph.ph-x:before { content: "\e4f6"; }
 @font-face { font-family: "Phosphor-Light"; src: url("./icons-light.woff2?v=d7d71db2") format("woff2"); font-weight: normal; font-style: normal; font-display: block; }
 .ph-light { font-family: "Phosphor-Light" !important; speak: never; font-style: normal; font-weight: normal; font-variant: normal; text-transform: none; line-height: 1; letter-spacing: 0; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
 .ph-light.ph-hourglass-medium:before { content: "\e2b8"; }

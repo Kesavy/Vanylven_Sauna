@@ -20,7 +20,7 @@ WEATHER = ['cloud-lightning', 'cloud-snow', 'cloud-rain', 'cloud-fog', 'cloud', 
 out = '/* Phosphor Icons 2.1.1, MIT licence, phosphoricons.com. Only the icons this site uses: see tools/build_icons.py */\n'
 for cls, font, css, name, extra in (('ph', 'Phosphor', 'regular', 'icons-regular', WEATHER), ('ph-light', 'Phosphor-Light', 'light', 'icons-light', [])):
     codes = dict(re.findall(r'\.%s\.ph-([a-z0-9-]+):before \{\s*content: "\\([0-9a-f]+)"' % cls, open(os.path.join(V, css + '.css'), encoding='utf-8').read()))
-    used = sorted(set(re.findall(r'\b%s ph-([a-z][a-z0-9-]*[a-z0-9])(?![a-z0-9-])' % cls, text)) | set(extra))
+    used = sorted(set(re.findall(r'\b%s ph-([a-z](?:[a-z0-9-]*[a-z0-9])?)(?![a-z0-9-])' % cls, text)) | set(extra))
     missing = [u for u in used if u not in codes]
     assert not missing, f'Unknown icons: {missing}'
     dest = os.path.join(V, name + '.woff2')
