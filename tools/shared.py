@@ -1,6 +1,9 @@
 # One header, menu and footer for every page. The home page is the source of truth;
 # subpages get the same markup with paths adjusted, and the header starts in its "solid" state.
 
+import hashlib
+import os
+
 CALENDLY = 'https://calendly.com/vanylvensauna/sauna'
 # Gift card orders go to this service (separate Vercel project, see the vanylven_vouchers folder)
 SHARE_IMAGE = 'https://www.vanylvensauna.no/share/'  # rewritten to the gift card service's /api/og (vercel.json)
@@ -101,13 +104,21 @@ def place(lang, desc):
     return '<script type="application/ld+json">\n' + json.dumps(data, ensure_ascii=False, indent=2) + '\n</script>'
 
 
+def _icons_version():
+    # The address changes with the file, because vendor/ is cached for a year
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'vendor', 'phosphor', 'icons.css'), 'rb') as f:
+        return hashlib.sha1(f.read().replace(b'\r\n', b'\n')).hexdigest()[:8]
+
+
+ICONS_V = _icons_version()
+
+
 def assets(root):
     """Fonts and icons, served from this site so no visitor's IP goes to Google or a CDN."""
     return '\n'.join([
         f'<link rel="preload" href="{root}fonts/schibsted-grotesk-normal-latin.woff2" as="font" type="font/woff2" crossorigin>',
         f'<link rel="stylesheet" href="{root}fonts/fonts.css">',
-        f'<link rel="stylesheet" href="{root}vendor/phosphor/regular.css">',
-        f'<link rel="stylesheet" href="{root}vendor/phosphor/light.css">',
+        f'<link rel="stylesheet" href="{root}vendor/phosphor/icons.css?v={ICONS_V}">',
         ANALYTICS,
         umami(),
     ])

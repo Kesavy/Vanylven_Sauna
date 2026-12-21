@@ -1,0 +1,50 @@
+/* Phosphor Icons 2.1.1, MIT licence, phosphoricons.com. Only the icons this site uses: see tools/build_icons.py */
+@font-face { font-family: "Phosphor"; src: url("./icons-regular.woff2?v=8dbc627c") format("woff2"); font-weight: normal; font-style: normal; font-display: block; }
+.ph { font-family: "Phosphor" !important; speak: never; font-style: normal; font-weight: normal; font-variant: normal; text-transform: none; line-height: 1; letter-spacing: 0; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+.ph.ph-apple-logo:before { content: "\e516"; }
+.ph.ph-arrow-left:before { content: "\e058"; }
+.ph.ph-arrow-right:before { content: "\e06c"; }
+.ph.ph-arrow-up-right:before { content: "\e092"; }
+.ph.ph-at:before { content: "\e0ac"; }
+.ph.ph-backpack:before { content: "\e922"; }
+.ph.ph-calendar-blank:before { content: "\e10a"; }
+.ph.ph-calendar-x:before { content: "\e10c"; }
+.ph.ph-chat-text:before { content: "\e17a"; }
+.ph.ph-check:before { content: "\e182"; }
+.ph.ph-cloud:before { content: "\e1aa"; }
+.ph.ph-cloud-fog:before { content: "\e53c"; }
+.ph.ph-cloud-lightning:before { content: "\e1b2"; }
+.ph.ph-cloud-moon:before { content: "\e53e"; }
+.ph.ph-cloud-rain:before { content: "\e1b4"; }
+.ph.ph-cloud-snow:before { content: "\e1b8"; }
+.ph.ph-cloud-sun:before { content: "\e540"; }
+.ph.ph-copy:before { content: "\e1ca"; }
+.ph.ph-device-mobile:before { content: "\e1e0"; }
+.ph.ph-drop:before { content: "\e210"; }
+.ph.ph-envelope-simple:before { content: "\e218"; }
+.ph.ph-facebook-logo:before { content: "\e226"; }
+.ph.ph-gift:before { content: "\e276"; }
+.ph.ph-globe:before { content: "\e288"; }
+.ph.ph-globe-hemisphere-west:before { content: "\e28c"; }
+.ph.ph-house:before { content: "\e2c2"; }
+.ph.ph-info:before { content: "\e2ce"; }
+.ph.ph-instagram-logo:before { content: "\e2d0"; }
+.ph.ph-key:before { content: "\e2d6"; }
+.ph.ph-list:before { content: "\e2f0"; }
+.ph.ph-map-pin:before { content: "\e316"; }
+.ph.ph-map-trifold:before { content: "\e31a"; }
+.ph.ph-messenger-logo:before { content: "\e6d8"; }
+.ph.ph-moon:before { content: "\e330"; }
+.ph.ph-navigation-arrow:before { content: "\eade"; }
+.ph.ph-paper-plane-tilt:before { content: "\e398"; }
+.ph.ph-plus:before { content: "\e3d4"; }
+.ph.ph-question:before { content: "\e3e8"; }
+.ph.ph-shield-check:before { content: "\e40c"; }
+.ph.ph-star:before { content: "\e46a"; }
+.ph.ph-sun:before { content: "\e472"; }
+.ph.ph-sun-horizon:before { content: "\e5b6"; }
+.ph.ph-waves:before { content: "\e6de"; }
+@font-face { font-family: "Phosphor-Light"; src: url("./icons-light.woff2?v=d7d71db2") format("woff2"); font-weight: normal; font-style: normal; font-display: block; }
+.ph-light { font-family: "Phosphor-Light" !important; speak: never; font-style: normal; font-weight: normal; font-variant: normal; text-transform: none; line-height: 1; letter-spacing: 0; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+.ph-light.ph-hourglass-medium:before { content: "\e2b8"; }
+.ph-light.ph-users-three:before { content: "\e68e"; }

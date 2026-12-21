@@ -148,7 +148,7 @@ T = r'''<!doctype html>
         <p data-weather hidden></p>
       </div>
       <figure class="map">
-        <div class="gate" data-src="{gmap}" data-title="{map_title}" style="--bg:url('{img}fiska-harbour.jpg')">
+        <div class="gate" data-src="{gmap}" data-title="{map_title}" style="--bg:url('{img}web/fiska-harbour-720.webp')">
           <i class="ph ph-map-trifold" aria-hidden="true"></i>
           <p class="gate-h">{gate_h}</p>
           <p>{gate_p}</p>

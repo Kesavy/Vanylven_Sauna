@@ -146,15 +146,15 @@
 <link rel="apple-touch-icon" href="../img/favicon.png">
 <link rel="preload" href="../fonts/schibsted-grotesk-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../fonts/fonts.css">
-<link rel="stylesheet" href="../vendor/phosphor/regular.css">
-<link rel="stylesheet" href="../vendor/phosphor/light.css">
+<link rel="stylesheet" href="../vendor/phosphor/icons.css?v=cfec33e5">
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <!-- umami -->
 <!-- /umami -->
 <script src="../vendor/gsap/gsap.min.js"></script>
 <script src="../vendor/gsap/ScrollTrigger.min.js"></script>
-<link rel="preload" as="image" href="../img/deck-fjord.jpg">
+<link rel="preload" as="image" type="image/webp" media="(max-width: 767px) and (max-aspect-ratio: 7/10)" imagesrcset="../img/web/deck-fjord-tall-640.webp 640w, ../img/web/deck-fjord-tall-840.webp 840w" imagesizes="50vh">
+<link rel="preload" as="image" type="image/webp" media="not all and (max-width: 767px) and (max-aspect-ratio: 7/10)" imagesrcset="../img/web/deck-fjord-1280.webp 1280w, ../img/web/deck-fjord-2000.webp 2000w" imagesizes="max(100vw, 134vh)">
 <style>
   /*
     Vanylven Sauna v2: a story told in steam.
@@ -191,6 +191,7 @@
   .skip { position: absolute; left: 16px; top: -80px; z-index: 90; padding: 12px 18px; border-radius: 999px; background: var(--heat); color: var(--on-heat); font-weight: 700; text-decoration: none; transition: top .2s; }
   .skip:focus { top: 14px; }
   img { display: block; max-width: 100%; height: auto; }
+  picture { display: contents; }
   a { color: inherit; }
   button { font: inherit; color: inherit; }
   :focus-visible { outline: 3px solid var(--heat); outline-offset: 3px; }
@@ -555,7 +556,7 @@
   <!-- HERO: the screen starts fogged like a sauna window and clears as you scroll -->
   <section class="hero" id="hero">
     <div class="pin">
-      <div class="photo"><img src="../img/deck-fjord.jpg" width="2000" height="1500" alt="The sauna's glass front and deck above the calm Vanylvsfjord" fetchpriority="high"></div>
+      <div class="photo"><picture><source type="image/webp" media="(max-width: 767px) and (max-aspect-ratio: 7/10)" srcset="../img/web/deck-fjord-tall-640.webp 640w, ../img/web/deck-fjord-tall-840.webp 840w" sizes="50vh"><source type="image/webp" srcset="../img/web/deck-fjord-1280.webp 1280w, ../img/web/deck-fjord-2000.webp 2000w" sizes="max(100vw, 134vh)"><img src="../img/deck-fjord.jpg" width="2000" height="1500" alt="The sauna's glass front and deck above the calm Vanylvsfjord" fetchpriority="high"></picture></div>
       <canvas class="steam" data-steam="hero" aria-hidden="true"></canvas>
       <div class="fog-scroll"><div class="fog-intro"></div></div>
       <div class="shade"></div>
@@ -583,12 +584,12 @@
   <section class="ritual" id="ritual" aria-label="A visit, from arrival to the last round">
     <div class="stage">
       <!-- PHOTO WANTED for each act: dusk arrival, steam over the stones, a swimmer in the fjord, resting by the window in towels. -->
-      <div class="layer on" data-act="0"><img src="../img/exterior-dock.jpg" width="2000" height="1500" alt="The wooden sauna cabin on the stone pier, with the fjord and mountains behind" ></div>
-      <div class="layer" data-act="1"><img src="../img/stove-bucket.jpg" width="1536" height="2048" alt="The sauna stove with its stones, and a wooden bucket and ladle on the bench" style="object-position:50% 65%"></div>
-      <div class="layer" data-act="2"><img src="../img/interior-bench.jpg" width="1536" height="1155" alt="Inside the sauna: pale wooden benches and a wide window onto the fjord" style="object-position:20% 40%"></div>
-      <div class="layer" data-act="3"><img src="../img/deck-wide.jpg" width="2000" height="1500" alt="The deck along the sauna's glass wall, leading to the gangway and floating pier"></div>
-      <div class="layer" data-act="4"><img src="../img/window-view.jpg" width="1536" height="2048" alt="The view from the sauna window over the deck, the rocks and the fjord" style="object-position:50% 55%"></div>
-      <div class="layer" data-act="5"><img src="../img/deck-reflection.jpg" width="1536" height="1155" alt="Mountains and boathouses reflected in the sauna's glass wall"></div>
+      <div class="layer on" data-act="0"><picture><source type="image/webp" media="(max-width: 767px) and (max-aspect-ratio: 7/10)" srcset="../img/web/exterior-dock-tall-640.webp 640w, ../img/web/exterior-dock-tall-840.webp 840w" sizes="50vh"><source type="image/webp" srcset="../img/web/exterior-dock-1280.webp 1280w, ../img/web/exterior-dock-2000.webp 2000w" sizes="max(100vw, 134vh)"><img src="../img/exterior-dock.jpg" width="2000" height="1500" alt="The wooden sauna cabin on the stone pier, with the fjord and mountains behind" loading="lazy"></picture></div>
+      <div class="layer" data-act="1"><picture><source type="image/webp" media="(max-width: 767px) and (max-aspect-ratio: 7/10)" srcset="../img/web/stove-bucket-tall-640.webp 640w, ../img/web/stove-bucket-tall-840.webp 840w" sizes="50vh"><source type="image/webp" srcset="../img/web/stove-bucket-1000.webp 1000w, ../img/web/stove-bucket-1536.webp 1536w" sizes="max(100vw, 76vh)"><img src="../img/stove-bucket.jpg" width="1536" height="2048" alt="The sauna stove with its stones, and a wooden bucket and ladle on the bench" style="object-position:50% 65%" loading="lazy"></picture></div>
+      <div class="layer" data-act="2"><picture><source type="image/webp" media="(max-width: 767px) and (max-aspect-ratio: 7/10)" srcset="../img/web/interior-bench-tall-640.webp 640w, ../img/web/interior-bench-tall-808.webp 808w" sizes="50vh"><source type="image/webp" srcset="../img/web/interior-bench-1000.webp 1000w, ../img/web/interior-bench-1536.webp 1536w" sizes="max(100vw, 134vh)"><img src="../img/interior-bench.jpg" width="1536" height="1155" alt="Inside the sauna: pale wooden benches and a wide window onto the fjord" style="object-position:20% 40%" loading="lazy"></picture></div>
+      <div class="layer" data-act="3"><picture><source type="image/webp" media="(max-width: 767px) and (max-aspect-ratio: 7/10)" srcset="../img/web/deck-wide-tall-640.webp 640w, ../img/web/deck-wide-tall-840.webp 840w" sizes="50vh"><source type="image/webp" srcset="../img/web/deck-wide-1280.webp 1280w, ../img/web/deck-wide-2000.webp 2000w" sizes="max(100vw, 134vh)"><img src="../img/deck-wide.jpg" width="2000" height="1500" alt="The deck along the sauna's glass wall, leading to the gangway and floating pier" loading="lazy"></picture></div>
+      <div class="layer" data-act="4"><picture><source type="image/webp" media="(max-width: 767px) and (max-aspect-ratio: 7/10)" srcset="../img/web/window-view-tall-640.webp 640w, ../img/web/window-view-tall-840.webp 840w" sizes="50vh"><source type="image/webp" srcset="../img/web/window-view-1000.webp 1000w, ../img/web/window-view-1536.webp 1536w" sizes="max(100vw, 76vh)"><img src="../img/window-view.jpg" width="1536" height="2048" alt="The view from the sauna window over the deck, the rocks and the fjord" style="object-position:50% 55%" loading="lazy"></picture></div>
+      <div class="layer" data-act="5"><picture><source type="image/webp" media="(max-width: 767px) and (max-aspect-ratio: 7/10)" srcset="../img/web/deck-reflection-tall-640.webp 640w, ../img/web/deck-reflection-tall-808.webp 808w" sizes="50vh"><source type="image/webp" srcset="../img/web/deck-reflection-720.webp 720w, ../img/web/deck-reflection-1000.webp 1000w, ../img/web/deck-reflection-1536.webp 1536w" sizes="max(100vw, 134vh)"><img src="../img/deck-reflection.jpg" width="1536" height="1155" alt="Mountains and boathouses reflected in the sauna's glass wall" loading="lazy"></picture></div>
       <div class="shade"></div>
       <div class="warm" id="warm"></div>
       <div class="chill" id="chill"></div>
@@ -660,10 +661,10 @@
         <h2>The shore</h2>
         <p>Still water, old stone piers and mountains on every side. This is what you see from the bench.</p>
       </div>
-      <figure><img src="../img/harbour-reflection.jpg" width="2000" height="1504" loading="lazy" alt="The old stone pier at Fiskå mirrored in still water"></figure>
-      <figure class="up"><img src="../img/fiska-harbour.jpg" width="1536" height="2048" loading="lazy" alt="Fiskå harbour with houses and mountains reflected in the water"></figure>
-      <figure class="down"><img src="../img/fjord-calm.jpg" width="1536" height="2048" loading="lazy" alt="The still Vanylvsfjord at dusk, with the mountains mirrored in the water"></figure>
-      <figure><img src="../img/deck-reflection.jpg" width="1536" height="1155" loading="lazy" alt="Mountains and boathouses reflected in the sauna's glass wall"></figure>
+      <figure><img src="../img/harbour-reflection.jpg" srcset="../img/web/harbour-reflection-720.webp 720w, ../img/web/harbour-reflection-1000.webp 1000w, ../img/web/harbour-reflection-1500.webp 1500w, ../img/web/harbour-reflection-2000.webp 2000w" sizes="(max-width: 767px) 52vh, 102vh" width="2000" height="1504" loading="lazy" alt="The old stone pier at Fiskå mirrored in still water"></figure>
+      <figure class="up"><img src="../img/fiska-harbour.jpg" srcset="../img/web/fiska-harbour-480.webp 480w, ../img/web/fiska-harbour-720.webp 720w, ../img/web/fiska-harbour-1100.webp 1100w" sizes="(max-width: 767px) 36vh, 48vh" width="1536" height="2048" loading="lazy" alt="Fiskå harbour with houses and mountains reflected in the water"></figure>
+      <figure class="down"><img src="../img/fjord-calm.jpg" srcset="../img/web/fjord-calm-480.webp 480w, ../img/web/fjord-calm-720.webp 720w, ../img/web/fjord-calm-1100.webp 1100w" sizes="(max-width: 767px) 36vh, 48vh" width="1536" height="2048" loading="lazy" alt="The still Vanylvsfjord at dusk, with the mountains mirrored in the water"></figure>
+      <figure><img src="../img/deck-reflection.jpg" srcset="../img/web/deck-reflection-720.webp 720w, ../img/web/deck-reflection-1000.webp 1000w, ../img/web/deck-reflection-1536.webp 1536w" sizes="(max-width: 767px) 52vh, 102vh" width="1536" height="1155" loading="lazy" alt="Mountains and boathouses reflected in the sauna's glass wall"></figure>
       <span class="end"></span>
     </div>
     <div class="wrap"><div class="arrows" role="group" aria-label="Move through the photos"><button class="pebble go-prev" type="button" aria-label="Previous"><i class="ph ph-arrow-left" aria-hidden="true"></i></button><button class="pebble p2 go-next" type="button" aria-label="Next"><i class="ph ph-arrow-right" aria-hidden="true"></i></button></div></div>
@@ -739,7 +740,7 @@
 
   <!-- RULES on fogged glass -->
   <section class="rules" id="rules">
-    <img src="../img/pier-rocks.jpg" width="2000" height="1500" loading="lazy" alt="">
+    <img src="../img/web/pier-rocks-800.webp" width="800" height="600" loading="lazy" alt="">
     <div class="wrap">
       <div class="glass reveal">
         <h2>Before you come</h2>
@@ -779,7 +780,7 @@
   <section class="duo" id="find">
     <div class="wrap">
       <article class="card reveal">
-        <img src="../img/gift-card.png" width="587" height="624" loading="lazy" alt="A Vanylven Sauna gift card">
+        <img src="../img/web/gift-card-587.webp" width="587" height="624" loading="lazy" alt="A Vanylven Sauna gift card">
         <div class="body">
           <h2>Give a few relaxing hours</h2>
           <p>A gift card is something to do, not something to keep. You choose the number of hours.</p>
@@ -787,7 +788,7 @@
         </div>
       </article>
       <article class="card reveal">
-        <img src="../img/harbour-reflection.jpg" width="2000" height="1504" loading="lazy" alt="">
+        <img src="../img/harbour-reflection.jpg" srcset="../img/web/harbour-reflection-720.webp 720w, ../img/web/harbour-reflection-1000.webp 1000w, ../img/web/harbour-reflection-1500.webp 1500w, ../img/web/harbour-reflection-2000.webp 2000w" sizes="(max-width: 767px) 480px, (max-width: 1023px) max(100vw, 760px), 760px" width="2000" height="1504" loading="lazy" alt="">
         <div class="body">
           <h2>Find us in Fiskå</h2>
           <p>Below <a href="https://www.fiskaabrygge.no/" target="_blank" rel="noopener">Fiskå Brygge Gjestgiveri</a>, on the shore of the Vanylvsfjord.</p>
@@ -1290,10 +1291,10 @@
   const narrow = matchMedia('(max-width: 767px)');
   // Each act gets its own copy of its photo, so it slides with the text
   acts.forEach((a, i) => {
-    const src = layers[i].querySelector('img');
-    const img = src.cloneNode();
-    img.removeAttribute('style'); img.style.objectPosition = src.style.objectPosition; img.loading = 'lazy';
-    const bg = document.createElement('div'); bg.className = 'bg'; bg.appendChild(img); a.prepend(bg);
+    const src = layers[i].querySelector('picture');
+    const pic = src.cloneNode(true), img = pic.querySelector('img');
+    img.removeAttribute('style'); img.style.objectPosition = src.querySelector('img').style.objectPosition; img.loading = 'lazy';
+    const bg = document.createElement('div'); bg.className = 'bg'; bg.appendChild(pic); a.prepend(bg);
   });
   const arrows = (box, group, step) => {
     const [prev, next] = group.querySelectorAll('button');
